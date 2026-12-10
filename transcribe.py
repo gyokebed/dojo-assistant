@@ -17,6 +17,20 @@ import os
 
 from faster_whisper import WhisperModel
 
+# PyAV 19 dropped the `metadata_errors` kwarg that faster-whisper 1.2.1 still passes
+# to av.open(); strip it so decode works across both. (av 14.x has no cp312 wheel
+# here, so pinning down was worse than shimming.)
+import av as _av
+_orig_av_open = _av.open
+
+
+def _av_open_shim(*args, **kwargs):
+    kwargs.pop("metadata_errors", None)
+    return _orig_av_open(*args, **kwargs)
+
+
+setattr(_av, "open", _av_open_shim)  # runtime shim; ty can't track dynamic patching
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 VIDEOS = os.path.join(HERE, "data", "videos")
 VIDEO_EXTS = (".mp4", ".mov", ".mkv", ".webm", ".m4a", ".mp3", ".wav")
