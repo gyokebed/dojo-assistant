@@ -140,6 +140,9 @@ def store(collection_name: str, chunks: list[dict], texts_key: str) -> None:
     existing = col.count()
     if existing:
         col.delete(ids=[f"{collection_name}-{i}" for i in range(existing)])
+    if not chunks:
+        print(f"  {collection_name}: nothing to index (0 chunks) — left empty")
+        return
     vectors = embed([c[texts_key] for c in chunks])
     col.add(
         ids=[f"{collection_name}-{i}" for i in range(len(chunks))],
