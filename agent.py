@@ -223,7 +223,9 @@ def check_status(answer: str, steps: list[dict]) -> tuple[str, str]:
         return "partial", "a tool errored but others returned results"
     if empty:
         if any(h in low for h in HEDGES):
-            return "done", "sources came back empty and the answer says so"
+            # The course expects an unanswerable question to end "not done": the agent
+            # behaved correctly, but the question was not answered.
+            return "partial", "no source could answer it; the agent said so honestly"
         return "failed", "sources came back empty but the answer still states facts"
 
     if not (set(re.findall(r"[\w-]+\.md", answer)) or re.findall(r"https?://\S+", answer)
