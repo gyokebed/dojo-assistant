@@ -1,14 +1,14 @@
 # Events calendar — 2027
 
-> [FILL: Real upcoming dates. Ground truth for "when is the next belt exam?" — keep this current.]
-
 ## Q1 2027
-- Belt exam: [FILL: date]
-- Seminar: [FILL: guest instructor, topic, date]
-- Tournament: [FILL: name, city, date]
+- Belt exam: sábado 13 de febrero. 
+- Seminar: Saenchai, peleador de muay thai originario de Thailandia.
+- Tournament: Torneo estatal de WAKO domingo 7 de marzo.
 
 ## Q2 2027
-- [FILL]
+- Belt exam: domingo 02 de mayo. 
+- Seminar: Erick "el terrible morales", boxeador profesional, ex campeón mundial de boxeo.
+- Tournament: Torneo nacional de WAKO domingo 13 de junio.
 
 ## Recurring
-- [FILL: e.g. open house every first Saturday]
+- Sparring en la escuela de Texcoco cada 3 meses. La fecha exacta se da a conocer un mes con anticipación.

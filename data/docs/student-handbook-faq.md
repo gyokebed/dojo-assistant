@@ -1,21 +1,19 @@
 # Student handbook — FAQ
 
-> [FILL: ordinary questions parents and students ask. Keep the office note at the end.]
-
 ## Can I watch my child's class?
-[FILL: seating, rules]
+Sí, solo 2 acompañantes máximo.
 
 ## What should my child bring to the first class?
-[FILL: uniform for the trial, water, no jewelry]
+Ropa deportiva.
 
 ## How long until the first belt?
-[FILL: consistent with promotion-rules.md]
+3 meses mínimo.
 
 ## Do you close for holidays?
-[FILL: dates]
+Basado en los días de descanso oficial de la secretaria de educación pública y la CONADE.
 
 ## Can we switch class days?
-[FILL: policy]
+Con justificante médico y la clase debe coincidir con el nivel y edad del alumno.
 
 ---
 

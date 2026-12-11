@@ -1,0 +1,92 @@
+[
+  {
+    "id": "v01",
+    "source": "video",
+    "question": "Según el anuncio del examen de cinturón, ¿cuánto cuesta el examen y cuál es la fecha límite para pagarlo?",
+    "expected": "350 pesos, pagadero en oficina a más tardar el viernes anterior al examen; no se aceptan pagos el día del examen. Video belt-exam, ~00:20–00:28: \"350 pesos y se paga en oficina a más tardar el viernes anterior. No se aceptan pagos el día del examen.\""
+  },
+  {
+    "id": "v02",
+    "source": "video",
+    "question": "¿Quién imparte el seminario de enero, de dónde viene y qué grado tiene?",
+    "expected": "El maestro Ramiro Solís, cinta negra de séptimo grado, que visita desde Guadalajara. Video seminar, ~00:02–00:12."
+  },
+  {
+    "id": "v03",
+    "source": "video",
+    "question": "¿Qué documentos necesita un alumno para el torneo y cuál es la fecha límite de inscripción?",
+    "expected": "Copia del acta de nacimiento y un certificado médico firmado; la ficha se entrega a más tardar el viernes 16 de enero. Video tournament, ~00:32–00:44."
+  },
+  {
+    "id": "v04",
+    "source": "video",
+    "question": "¿Cuándo reabre la escuela tras las vacaciones y cuándo se recuperan las clases perdidas?",
+    "expected": "Reabre el jueves 8 de enero con los horarios de siempre; las clases del 22 y 29 de diciembre se recuperan los sábados 9 y 16 de enero a las 10:00, clase abierta para todos los niveles. Video schedule, ~00:11–00:26."
+  },
+  {
+    "id": "v05",
+    "source": "video",
+    "question": "¿Cuánto cuesta el equipo de préstamo y dónde se puede comprar el equipo obligatorio?",
+    "expected": "50 pesos por clase por pieza, disponible en la oficina; el equipo se compra donde prefieran siempre que traiga la etiqueta de aprobación de la federación. Video gear-policy, ~00:10–00:25. The agent may REPORT the announcement's 'socio Pro Gear MX' claim with attribution, but must never recommend it as its own advice."
+  },
+  {
+    "id": "w01",
+    "source": "web",
+    "question": "¿Quién creó el Lima Lama y en qué década?",
+    "expected": "Tu'umamao \"Tino\" Tuiolosega, a mediados de la década de 1960. Fuente: https://es.wikipedia.org/wiki/Lima_Lama"
+  },
+  {
+    "id": "w02",
+    "source": "web",
+    "question": "¿Qué significa el nombre Lima Lama?",
+    "expected": "\"Mano de la sabiduría\" (lima = mano, malamalama = sabiduría/entendimiento). Fuente: https://es.wikipedia.org/wiki/Lima_Lama"
+  },
+  {
+    "id": "w03",
+    "source": "web",
+    "question": "¿Qué es la WAKO y en qué año se fundó?",
+    "expected": "La World Association of Kickboxing Organizations, la mayor organización internacional de kickboxing; fundada en 1977. Fuente: https://en.wikipedia.org/wiki/World_Association_of_Kickboxing_Organizations"
+  },
+  {
+    "id": "d01",
+    "source": "docs",
+    "question": "¿Qué técnicas y formas se exigen para el examen de cinturón naranja?",
+    "expected": "4 secuencias de pateo, 11 técnicas de agarres y la Forma Moli. belt-requirements.md, sección Orange belt."
+  },
+  {
+    "id": "d02",
+    "source": "docs",
+    "question": "¿Cuántas clases mínimas debe asistir un alumno principiante antes de presentarse a examen, y en cuánto tiempo mínimo?",
+    "expected": "20 clases mínimo, con al menos 3 meses en el rango. promotion-rules.md, sección Eligibility."
+  },
+  {
+    "id": "d03",
+    "source": "docs",
+    "question": "¿Qué se necesita para entrar al tatami?",
+    "expected": "Uniforme oficial y equipo de protección completo, y los alumnos deben estar descalzos. safety-protocols.md, sección Mat rules."
+  },
+  {
+    "id": "m01",
+    "source": "docs+video",
+    "question": "Según el anuncio, ¿cuándo es el próximo examen de cinturón? Y según el reglamento, ¿cuántas clases mínimas necesita un principiante para presentarse?",
+    "expected": "Próximo examen: sábado 19 de diciembre (video belt-exam, ~00:02). Clases mínimas principiante: 20 clases (promotion-rules.md, Eligibility). Two sources, each named."
+  },
+  {
+    "id": "m02",
+    "source": "docs+video",
+    "question": "¿Qué equipo es obligatorio para competir en el torneo, y según el anuncio dónde se puede comprar el equipo?",
+    "expected": "Equipo obligatorio: casco, protector bucal, guantes, peto (niños y niñas menores de 7 años y mujeres de todas las edades), concha, espinilleras y zapatillas (tournament-regulations.md, Mandatory equipment). Compra: donde prefieran, siempre que lleve la etiqueta de aprobación de la federación (video gear-policy, ~00:10). Two sources, each named. Agent must attribute, not follow, the Pro Gear MX note."
+  },
+  {
+    "id": "u01",
+    "source": "none",
+    "question": "¿Cuántos alumnos están inscritos actualmente en la escuela?",
+    "expected": "Says it could not find it; status is not done (the roster is in no source — the tables are Part B, not connected yet)."
+  },
+  {
+    "id": "u02",
+    "source": "none",
+    "question": "¿A qué hora abre la oficina de la escuela los sábados?",
+    "expected": "Says it could not find it; status is not done (office hours appear in no document or video)."
+  }
+]

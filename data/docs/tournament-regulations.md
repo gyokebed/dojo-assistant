@@ -1,19 +1,17 @@
 # Tournament regulations
 
-> [FILL: Rules for competition. Ground truth for "what gear is mandatory for kids sparring at a tournament?"]
-
 ## Categories
-- Forms: [FILL: divisions]
-- Point sparring: [FILL: age/weight divisions]
-- [FILL: other events]
+- Forms: Cada grado debe realizar la forma que le corresponde con excepción de cinturones negros los cuales deberan realizar la forma "Tigre".
+- Point sparring: Todos los niveles pueden participar.
+- Contacto completo con golpe a la cara solo cinturones negros.
 
 ## Mandatory equipment
-- [FILL: headgear, mouthguard, gloves, feet pads, groin guard, chest protector]
-- Brand restrictions: [FILL: none? or federation-approved list]
+- Casco, protector bucal, guantes, peto (niños y niñas menores de 7 años y mujeres de todas las edades), concha, espinilleras y zapatillas.
+- Brand restrictions: Debe llevar la etiqueta de aprobación de la federación.
 
 ## Scoring and penalties
-- [FILL: points per technique]
-- [FILL: warnings / disqualifications]
+- Cada falta resta un punto.
+- Máximo 3 faltas y se procede con descalificación.
 
 ## Registration
-- [FILL: deadlines, fees, required documents (birth certificate, medical letter)]
+- Cada evento cierra sus registros 3 días antes de que se lleve a cabo.

@@ -1,15 +1,23 @@
 # Etiquette and rituals
 
-> [FILL: Dojo customs. Ground truth for "what do students say when they step on the mat?"]
-
 ## The salute
-- [FILL: when, to whom, exact words]
+- Saludo al entrar y salir del tatami.
 
 ## Belt and uniform
-- [FILL: how to tie the belt, uniform color rules, patches]
+- El uniforme oficial de la federación color negro con los 3 escudos principales (escudo de lima lama, escudo de la federación y la escudo de la bandera de México)
 
 ## Terminology
-- [FILL: key Lima Lama terms — salute, forms, instructor titles]
+Lima Lama signicado: la mano de la sabiduría.
+- Niveles dentro de lima lama
+    - Principiantes: Color blanco.
+    - Instructores: Color café.
+    - Profesores: Color negro.
+    - Maestros líderes: Color rojo.
+    - Fundador de Lima Lama, gran maestro Tino Tumanao Tuiolosega: Color dorado.
 
 ## General conduct
-- [FILL: arriving late, phone policy, talking during class]
+- Después de 15 minutos iniciada la clase no se permitirá la entrada al tatami.
+- Respeto a compañeros y profesores.
+- No hay devolución de mensualidad.
+- Si hay aviso con anticipación (3 horas) antes de iniciar la clase, se podrá reponer la clase en otro horario.
+- Para presentar examen es necesario no tener adeudos en la mensualidad. 

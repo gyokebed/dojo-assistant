@@ -1,16 +1,14 @@
 # Weekly class curriculum
 
-> [FILL: What each class type covers, week structure. This answers "what does the Thursday adults class focus on?"]
-
 ## Lima Lama Kids (Mon/Thu 17:00–18:00)
-- Warm-up: [FILL]
-- Technique block: [FILL]
-- [FILL: games / discipline elements]
+- Warm-up: Coordinación en escaleras
+- Technique block: Golpes de pelea (rectos, volados, ganchos, patada de frente)
+- Tecnica de agarre No. 1
 
 ## Lima Lama Adults (Mon/Thu 18:30–19:45)
-- Warm-up: [FILL]
-- Technique block: [FILL]
-- Sparring / application: [FILL]
+-- Warm-up: Coordinación en escaleras
+- Technique block: Golpes de pelea (rectos, volados, ganchos, patada de frente)
+- Tecnica de agarre No. 1 y 2
 
 ## Open Mat (Sat 10:00–11:30)
-- [FILL: unsupervised practice rules, who may attend]
+- Todos los alumnos a partir de cinta azul y edad a partir de 10 años.

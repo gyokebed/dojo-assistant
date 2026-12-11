@@ -64,21 +64,27 @@ def load_doc_chunks() -> list[dict]:
     chunks = []
     for path in sorted(glob.glob(os.path.join(DOCS, "*.md"))):
         name = os.path.basename(path)
-        section, title = [], "(top)"
-        sections = {title: []}
+        title, section, buf = "", "(top)", []
+        sections = {section: []}
         for line in open(path, encoding="utf-8").read().splitlines() + ["## "]:
-            if line.startswith("## "):
-                sections[title] = section
-                title, section = line[3:].strip(), []
-                sections[title] = []
+            if line.startswith("# "):
+                title = line[2:].strip()
+            elif line.startswith("## "):
+                sections[section] = buf
+                section, buf = line[3:].strip(), []
+                sections[section] = []
             else:
-                section.append(line)
+                buf.append(line)
         for heading, lines in sections.items():
             body = "\n".join(lines).strip()
             if not body:
                 continue
             for text in chunk_section(body):
-                chunks.append({"file": name, "section": heading, "text": text})
+                # The doc title and section heading travel INSIDE the chunk text:
+                # a chunk that never says "Orange belt" cannot be retrieved by an
+                # orange-belt question, no matter what its metadata says.
+                chunks.append({"file": name, "section": heading,
+                               "text": f"{title} — {heading}\n{text}"})
     return chunks
 
 

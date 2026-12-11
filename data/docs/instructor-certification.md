@@ -1,17 +1,15 @@
 # Instructor certification path
 
-> [FILL: How someone becomes an instructor at the school. Ground truth for "what rank do you need to teach the kids class?"]
-
 ## Requirements
-- Minimum rank: [FILL: e.g. blue belt to assist, brown to lead]
-- Minimum age: [FILL]
-- Certification: [FILL: federation course, hours, first-aid requirement]
+- Minimum rank: Cinta negra para poder impartir clases. 
+- Minimum age: Cinta verde para poder ser asistente del profesor a cargo.
+- Certification: Certificado avalado por la Federación Mexicana de Lima Lama
 
 ## Assistant instructor duties
-- [FILL]
+- Tener cinturon café o mayor
 
 ## Lead instructor duties
-- [FILL]
+- Tener buena salud física y mostrar con técnica los movimientos.
 
 ## Recertification
-- [FILL: frequency]
+- Lo que el reglamento vigente de la federación indique.

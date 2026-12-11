@@ -1,18 +1,11 @@
 # Safety protocols
 
-> [FILL: Injury and safety procedures. Ground truth for "what is the protocol for a suspected concussion?"]
-
-## Injury protocol
-- Minor (bruise, scrape): [FILL]
-- Suspected concussion: [FILL: immediate removal, parent notification, medical clearance requirement]
-- Fracture / serious: [FILL: emergency contact chain]
-
 ## Sparring gear requirements
-- Kids: [FILL]
-- Adults: [FILL]
+- Kids: Equipo completo. 
+- Adults: Equipo completo.
 
 ## Mat rules
-- [FILL: no shoes, jewelry, supervision requirements]
+- Entrar con uniforme oficial y equipo de protección completo. Los alumnos deberan estar descalzos.
 
 ## Emergency contacts
-- [FILL: who holds first-aid certification; nearest hospital]
+- Cada alumno deberá llenar el formato con los contactos de emergencia.
