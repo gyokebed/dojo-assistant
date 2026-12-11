@@ -10,3 +10,4 @@ data/videos/*.webm
 data/videos/*.m4a
 data/videos/*.mp3
 data/videos/*.wav
+.DS_Store
