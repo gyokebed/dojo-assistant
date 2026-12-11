@@ -1,0 +1,33 @@
+{
+ "video": "schedule",
+ "file": "data/videos/schedule.mp4",
+ "url": null,
+ "language": "es",
+ "segments": [
+  {
+   "start": 1.6,
+   "end": 11.2,
+   "text": "familias un aviso sobre las vacaciones del 21 de diciembre al 6 de enero no habrá clases la"
+  },
+  {
+   "start": 11.2,
+   "end": 18.8,
+   "text": "escuela abre de nuevo el jueves 8 de enero con los horarios de siempre las clases del 22 y 29 de"
+  },
+  {
+   "start": 18.8,
+   "end": 26.9,
+   "text": "diciembre que se pierden las vamos a recuperar el sábado 9 y el sábado 16 de enero a las 10 de"
+  },
+  {
+   "start": 26.9,
+   "end": 34.6,
+   "text": "la mañana clase abierta para todos los niveles los pagos de enero pueden hacerse desde el primero de"
+  },
+  {
+   "start": 34.6,
+   "end": 43.6,
+   "text": "enero en oficina o por transferencia les deseo unas excelentes vacaciones y nos vemos el 8 de enero"
+  }
+ ]
+}

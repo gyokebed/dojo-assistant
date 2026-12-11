@@ -21,6 +21,9 @@ import os
 import re
 
 import requests
+from dotenv import load_dotenv
+
+load_dotenv()
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(HERE, "data", "docs")
@@ -30,7 +33,7 @@ EMBED_MODEL = "openai/text-embedding-3-small"
 
 MAX_CHARS = 1200     # document chunk ceiling
 OVERLAP = 200        # sentence-split overlap
-WINDOW_SEC = 30      # video transcript window
+WINDOW_SEC = 15      # video transcript window (short announcements → fine-grained moments)
 BATCH = 64           # embedding batch size
 
 
@@ -148,7 +151,7 @@ def store(collection_name: str, chunks: list[dict], texts_key: str) -> None:
         ids=[f"{collection_name}-{i}" for i in range(len(chunks))],
         embeddings=np.array(vectors, dtype=np.float32),
         documents=[c[texts_key] for c in chunks],
-        metadatas=[{k: v for k, v in c.items() if k != texts_key} for c in chunks],
+        metadatas=[{k: v for k, v in c.items() if k != texts_key and v is not None} for c in chunks],
     )
 
 

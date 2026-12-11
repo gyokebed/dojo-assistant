@@ -1,0 +1,53 @@
+{
+ "video": "seminar",
+ "file": "data/videos/seminar.mp4",
+ "url": null,
+ "language": "es",
+ "segments": [
+  {
+   "start": 2.9,
+   "end": 8.9,
+   "text": "El sábado 16 de enero tenemos un seminario especial con el maestro Ramiro Solís,"
+  },
+  {
+   "start": 8.9,
+   "end": 13.9,
+   "text": "cinta negra de séptimo grado que nos visita desde Guadalajara."
+  },
+  {
+   "start": 13.9,
+   "end": 20.9,
+   "text": "El seminario es de 10 de la mañana a una de la tarde aquí mismo y el tema son las formas avanzadas"
+  },
+  {
+   "start": 20.9,
+   "end": 24.9,
+   "text": "y sus aplicaciones de defensa personal."
+  },
+  {
+   "start": 24.9,
+   "end": 27.9,
+   "text": "El seminario es gratis para todos los miembros activos de la escuela."
+  },
+  {
+   "start": 27.9,
+   "end": 33.9,
+   "text": "Los acompañantes y familiares pueden participar con un costo de 200 pesos."
+  },
+  {
+   "start": 33.9,
+   "end": 39.9,
+   "text": "Los cupos son limitados, sólo hay espacio para 30 participantes"
+  },
+  {
+   "start": 39.9,
+   "end": 44.9,
+   "text": "y la lista de inscripción está en la recepción desde hoy."
+  },
+  {
+   "start": 44.9,
+   "end": 50.9,
+   "text": "Les recomiendo anotarse esta semana porque los lugares se llenan rápido."
+  }
+ ]
+}

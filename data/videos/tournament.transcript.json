@@ -1,0 +1,43 @@
+{
+ "video": "tournament",
+ "file": "data/videos/tournament.mp4",
+ "url": null,
+ "language": "es",
+ "segments": [
+  {
+   "start": 1.0,
+   "end": 6.1,
+   "text": "Atención equipos de competencia, el torneo regional de la Ciudad de México es el sábado"
+  },
+  {
+   "start": 6.1,
+   "end": 13.2,
+   "text": "6 de febrero. Las categorías son formas y combate, divididas por cinturón y por edad."
+  },
+  {
+   "start": 13.2,
+   "end": 18.9,
+   "text": "El equipo obligatorio para combate es casco, guantes, protector de pies, protector bucal"
+  },
+  {
+   "start": 18.9,
+   "end": 25.1,
+   "text": "y concha, sin excepciones. Si falta una pieza no pelean. Recuerden que todo el equipo"
+  },
+  {
+   "start": 25.1,
+   "end": 32.1,
+   "text": "debe de llevar la etiqueta de aprobación de la Federación. La inscripción cuesta 450 pesos por"
+  },
+  {
+   "start": 32.1,
+   "end": 39.1,
+   "text": "participante y la fecha límite para entregar su ficha es el viernes 16 de enero. Necesito también"
+  },
+  {
+   "start": 39.1,
+   "end": 45.7,
+   "text": "copia del acta de nacimiento y un certificado médico firmado. Sin excepciones."
+  }
+ ]
+}

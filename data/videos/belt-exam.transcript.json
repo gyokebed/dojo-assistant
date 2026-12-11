@@ -1,0 +1,53 @@
+{
+ "video": "belt-exam",
+ "file": "data/videos/belt-exam.mp4",
+ "url": null,
+ "language": "es",
+ "segments": [
+  {
+   "start": 1.7,
+   "end": 8.0,
+   "text": "Buenas tardes, familias de la escuela. Un recordatorio del examen de cinturón de"
+  },
+  {
+   "start": 8.0,
+   "end": 14.4,
+   "text": "diciembre. El examen es el sábado 19 de diciembre, aquí en el dollo. Les pido"
+  },
+  {
+   "start": 14.4,
+   "end": 20.9,
+   "text": "llegar 30 minutos antes de su horario asignado. El costo del examen es de"
+  },
+  {
+   "start": 20.9,
+   "end": 28.4,
+   "text": "350 pesos y se paga en oficina a más tardar el viernes anterior. No se"
+  },
+  {
+   "start": 28.4,
+   "end": 34.2,
+   "text": "aceptan pagos el día del examen. Para presentarse necesitan el uniforme completo,"
+  },
+  {
+   "start": 34.2,
+   "end": 40.9,
+   "text": "la cinta actual y el equipo de pelea. Los estudiantes de cinturón morado en"
+  },
+  {
+   "start": 40.9,
+   "end": 45.8,
+   "text": "adelante también traen su formulario de inscripción firmado por su instructor."
+  },
+  {
+   "start": 46.8,
+   "end": 52.7,
+   "text": "Si un estudiante no aprueba puede repetir el examen la próxima fecha sin costo"
+  },
+  {
+   "start": 52.7,
+   "end": 60.1,
+   "text": "adicional. Cualquier duda, háblenme después de clase y nos vemos el 19."
+  }
+ ]
+}

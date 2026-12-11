@@ -25,8 +25,8 @@ llegar treinta minutos antes de su horario asignado.
 El costo del examen es de trescientos cincuenta pesos, y se paga en oficina a más
 tardar el viernes anterior; no se aceptan pagos el día del examen.
 
-Para presentarse necesitan el uniforme completo, la cinta actual y el protector
-buccal. Los estudiantes de cinturón amarillo en adelante también traen su formulario
+Para presentarse necesitan el uniforme completo, la cinta actual y el equipo de pelea.
+Los estudiantes de cinturón morado en adelante también traen su formulario
 de inscripción firmado por su instructor.
 
 Si un estudiante no aprueba, puede repetir el examen la próxima fecha sin costo
@@ -60,12 +60,12 @@ sábado seis de febrero. Las categorías son formas y combate, divididas por cin
 y por edad.
 
 El equipo obligatorio para combate: casco, guantes, protectores de pies, protector
-buccal y coquilla. Sin excepciones — si falta una pieza, no pelean. Recuerden que
+bucal y concha. Sin excepciones — si falta una pieza, no pelean. Recuerden que
 todo el equipo debe llevar la etiqueta de aprobación de la federación.
 
 La inscripción cuesta cuatrocientos cincuenta pesos por participante, y la fecha
 límite para entregar su ficha es el viernes dieciséis de enero. Necesito también
-copia del acta de nacimiento y una carta médica firmada, sin excepciones."
+copia del acta de nacimiento y un certificado médico firmado, sin excepciones."
 
 **Planned question:** ¿Qué documentos necesita un alumno para el torneo y cuál es la fecha límite?
 **Expected moment:** documents + deadline (~1:20–1:40).
