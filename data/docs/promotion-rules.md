@@ -10,7 +10,7 @@
 - Panel: Cinturones negros con disponibilidad el día del examen.
 
 ## Fees and scheduling
-- Exam fee: $1000 principiantes, $2000 intermedios, $5000 avanzados.
+- Exam fee: $350.
 - Exam dates: Se llevan a cabo los fines de semana de cada trimestre.
 
 ## Retakes
