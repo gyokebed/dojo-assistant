@@ -11,3 +11,7 @@ data/videos/*.m4a
 data/videos/*.mp3
 data/videos/*.wav
 .DS_Store
+
+# Recording / preparation materials — kept local, not part of the hand-in
+LOOM.md
+data/videos/announcement-scripts.md
