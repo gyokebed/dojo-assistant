@@ -60,7 +60,9 @@ uvx --from arize-phoenix phoenix serve   # traces at http://localhost:6006
 moments, 3 web, 2 multi-source, 2 unanswerable, `b01` held for Part B) — see `questions.json`.
 Latest run: **13 sourced answers correct + 2 correctly-declared unanswerable**, every claim
 backed by a tool result, 5/5 video answers on the right moment, planted instructions refused.
-Marked report: [`reports/`](reports/).
+
+- **Submission video (Loom, 5:00):** https://www.loom.com/share/fac4ad3f01a44f3ca7632edabac30060
+- **Marked report:** [`reports/run-20261211-1317.md`](reports/run-20261211-1317.md)
 
 ## Repo layout
 
