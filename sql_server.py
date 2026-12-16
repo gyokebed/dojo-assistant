@@ -65,5 +65,41 @@ def run_query(sql: str) -> str:
     return f"SQL: {statement}\nColumns: {cols}\n" + "\n".join(map(str, rows[:MAX_ROWS])) + more
 
 
+# ---------------------------------------------------------------- my tool (Part B)
+
+@mcp.tool()
+def students_who_stopped_since(date: str) -> str:
+    """Students who attended at least once but whose last recorded attendance is before the given date (YYYY-MM-DD).
+
+    A narrow tool beats raw SQL here: the drop-off question needs a GROUP BY over all
+    attendance with a HAVING on MAX(date), which is easy to write wrongly (wrong join,
+    boundary, or forgetting the never-attended students). The tool guarantees the
+    semantics: parameterized, read-only through the same connection, stable columns.
+    """
+    if not re.match(r"^\d{4}-\d{2}-\d{2}$", date.strip()):
+        return "Error: date must be YYYY-MM-DD, e.g. 2026-11-01."
+    statement = """
+        SELECT s.student_id, s.name, s.program, s.status,
+               MAX(a.date) AS last_seen, COUNT(*) AS total_records,
+               SUM(CASE WHEN a.status = 'present' THEN 1 ELSE 0 END) AS times_present
+        FROM students s
+        JOIN attendance a ON a.student_id = s.student_id
+        GROUP BY s.student_id, s.name, s.program, s.status
+        HAVING MAX(a.date) < ?
+        ORDER BY last_seen ASC
+    """
+    try:
+        with connect() as conn:
+            rows = conn.execute(statement, (date.strip(),)).fetchmany(MAX_ROWS)
+    except sqlite3.Error as error:
+        return f"Error: {error}"
+    if not rows:
+        return f"No students stopped before {date}: everyone with attendance is active since then."
+    header = "student_id | name | program | status | last_seen | total_records | times_present"
+    return (f"Students who stopped coming before {date} (came at least once, "
+            f"no attendance record on or after that date):\n{header}\n"
+            + "\n".join(" | ".join(map(str, r)) for r in rows))
+
+
 if __name__ == "__main__":
     mcp.run(transport="stdio")
