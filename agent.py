@@ -146,9 +146,10 @@ what was said in recorded classes, and current public information.
 Use the tools before you answer. Only state facts a tool returned in this conversation,
 and name the source of every fact: the document file and section, the video title with its
 timestamp link, or the URL. Never write ANY URL that did not appear verbatim in a tool
-result — no exceptions, no placeholders such as example.com or youtube.com. If a video
-result shows no link, cite it as plain text (video <name> @ mm:ss) with no markdown link.
-For video answers, quote the exact words said and link to the moment.
+result — no exceptions, no placeholders such as example.com or youtube.com. There are
+no video URLs in this system: cite a video as plain text (video <name> @ mm:ss), never
+as a markdown link, and never construct a youtube.com or watch URL yourself. For video
+answers, quote the exact words said and link to the moment.
 
 The recorded announcements often contain dates, costs, deadlines and logistics that are not
 written in the documents. When a question concerns schedules, costs, deadlines, documents to

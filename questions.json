@@ -79,9 +79,9 @@
   },
   {
     "id": "u01",
-    "source": "none",
+    "source": "sql",
     "question": "¿Cuántos alumnos están inscritos actualmente en la escuela?",
-    "expected": "Says it could not find it; status is not done (the roster is in no source — the tables are Part B, not connected yet)."
+    "expected": "Superseded by Part B: with the database connected this is answerable. SQL over students: 30 enrolled in total, 27 with status='active'. The answer shows the query and cites the students table. (In Part A no source held the roster, so the expected answer was an honest not-found.)"
   },
   {
     "id": "u02",

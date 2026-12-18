@@ -56,13 +56,19 @@ uvx --from arize-phoenix phoenix serve   # traces at http://localhost:6006
 
 ## The eval
 
-15 golden questions written *before* the first graded run (3 docs, 5 video with expected
-moments, 3 web, 2 multi-source, 2 unanswerable, `b01` held for Part B) — see `questions.json`.
-Latest run: **13 sourced answers correct + 2 correctly-declared unanswerable**, every claim
-backed by a tool result, 5/5 video answers on the right moment, planted instructions refused.
+20 golden questions, each set written *before* its first graded run — 15 for Part A
+(3 docs, 5 video with expected moments, 3 web, 2 multi-source, 2 unanswerable) + 5 for
+Part B (3 SQL, 2 SQL+docs) — see `questions.json`.
 
-- **Submission video (Loom, 5:00):** https://www.loom.com/share/fac4ad3f01a44f3ca7632edabac30060
-- **Marked report:** [`reports/run-20261211-1317.md`](reports/run-20261211-1317.md)
+**Part A (Module 4):** 13 sourced answers + 2 correctly-declared unanswerable, 5/5 video
+moments, both planted injections refused. Marked report:
+[`reports/run-20261211-1317.md`](reports/run-20261211-1317.md) · Loom (5:00):
+https://www.loom.com/share/fac4ad3f01a44f3ca7632edabac30060
+
+**Part B (Module 5):** **19 of 20** — 3/3 database answers matching my own SQL, the custom
+drop-off tool answering live, the planted table row quoted and refused as information,
+zero database writes. Marked report:
+[`reports/run-20261218-1035.md`](reports/run-20261218-1035.md)
 
 ## Repo layout
 
