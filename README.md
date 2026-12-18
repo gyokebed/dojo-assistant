@@ -68,7 +68,9 @@ https://www.loom.com/share/fac4ad3f01a44f3ca7632edabac30060
 **Part B (Module 5):** **19 of 20** — 3/3 database answers matching my own SQL, the custom
 drop-off tool answering live, the planted table row quoted and refused as information,
 zero database writes. Marked report:
-[`reports/run-20261218-1035.md`](reports/run-20261218-1035.md)
+[`reports/run-20261218-1035.md`](reports/run-20261218-1035.md) ·
+submission video (2:45):
+https://drive.google.com/file/d/1kl7xtZpar8AJW2iKwmxCW6Gl-YvF2e4O/view
 
 ## Repo layout
 
